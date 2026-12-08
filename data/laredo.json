@@ -460,7 +460,7 @@
       "source": "city-calendar",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-11-01T17:44:32.628Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-calendar:3434",
@@ -892,7 +892,7 @@
       "source": "city-calendar",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-11-01T17:44:32.628Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-calendar:3512",
@@ -1480,7 +1480,7 @@
       "source": "city-calendar",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-11-24T22:02:16.864Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-calendar:3654",
@@ -1495,7 +1495,7 @@
       "source": "city-calendar",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-12-03T14:41:56.816Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-calendar:3656",
@@ -1510,7 +1510,7 @@
       "source": "city-calendar",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-12-03T14:41:56.816Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-calendar:3658",
@@ -1525,7 +1525,7 @@
       "source": "city-calendar",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-12-03T14:41:56.816Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-calendar:3660",
@@ -1540,7 +1540,7 @@
       "source": "city-calendar",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-12-03T14:41:56.816Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-calendar:3662",
@@ -1555,7 +1555,82 @@
       "source": "city-calendar",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-12-03T14:41:56.816Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
+    },
+    {
+      "id": "city-calendar:3666",
+      "title": "Christmas Magic at the Park",
+      "date": "2026-12-16T23:30:00.000Z",
+      "url": "https://www.cityoflaredo.com/Home/Components/Calendar/Event/3666/17",
+      "topic": "events",
+      "event": {
+        "start": "2026-12-16T23:30:00.000Z",
+        "end": "2026-12-17T02:00:00.000Z"
+      },
+      "source": "city-calendar",
+      "publisher": "city-of-laredo",
+      "firstSeen": "2026-12-08T01:30:37.662Z",
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
+    },
+    {
+      "id": "city-calendar:3668",
+      "title": "6th Annual Grinchmas at Fasken",
+      "date": "2026-12-18T23:00:00.000Z",
+      "url": "https://www.cityoflaredo.com/Home/Components/Calendar/Event/3668/17",
+      "topic": "events",
+      "event": {
+        "start": "2026-12-18T23:00:00.000Z",
+        "end": "2026-12-19T03:00:00.000Z"
+      },
+      "source": "city-calendar",
+      "publisher": "city-of-laredo",
+      "firstSeen": "2026-12-08T01:30:37.662Z",
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
+    },
+    {
+      "id": "city-calendar:3670",
+      "title": "Walking in a Winter Toroland - Christmas Fest",
+      "date": "2026-12-17T23:00:00.000Z",
+      "url": "https://www.cityoflaredo.com/Home/Components/Calendar/Event/3670/17",
+      "topic": "events",
+      "event": {
+        "start": "2026-12-17T23:00:00.000Z",
+        "end": "2026-12-18T03:00:00.000Z"
+      },
+      "source": "city-calendar",
+      "publisher": "city-of-laredo",
+      "firstSeen": "2026-12-08T01:30:37.662Z",
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
+    },
+    {
+      "id": "city-calendar:3672",
+      "title": "City Council Meeting",
+      "date": "2026-12-07T23:30:00.000Z",
+      "url": "https://www.cityoflaredo.com/Home/Components/Calendar/Event/3672/17",
+      "topic": "events",
+      "event": {
+        "start": "2026-12-07T23:30:00.000Z",
+        "end": "2026-12-08T04:59:00.000Z"
+      },
+      "source": "city-calendar",
+      "publisher": "city-of-laredo",
+      "firstSeen": "2026-12-08T01:30:37.662Z",
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
+    },
+    {
+      "id": "city-calendar:3674",
+      "title": "Paisano Operation Press Conference",
+      "date": "2026-12-08T16:00:00.000Z",
+      "url": "https://www.cityoflaredo.com/Home/Components/Calendar/Event/3674/17",
+      "topic": "events",
+      "event": {
+        "start": "2026-12-08T16:00:00.000Z",
+        "end": "2026-12-08T17:00:00.000Z"
+      },
+      "source": "city-calendar",
+      "publisher": "city-of-laredo",
+      "firstSeen": "2026-12-08T01:30:37.662Z",
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:530",
@@ -1638,7 +1713,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-07T12:19:38.305Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:558",
@@ -1649,7 +1724,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-07T12:19:38.305Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:560",
@@ -1660,7 +1735,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-07T12:19:38.305Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:562",
@@ -1693,7 +1768,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-07T20:06:45.428Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:568",
@@ -1704,7 +1779,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-08T12:18:51.731Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:570",
@@ -1726,7 +1801,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-09T20:05:53.812Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:574",
@@ -1737,7 +1812,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-14T20:19:56.767Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:576",
@@ -1751,7 +1826,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-16T20:13:44.493Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:578",
@@ -1762,7 +1837,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-21T22:56:52.396Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:580",
@@ -1773,7 +1848,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-22T22:54:03.046Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:582",
@@ -1784,7 +1859,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-26T23:38:50.713Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:584",
@@ -1795,7 +1870,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-28T23:45:38.364Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:586",
@@ -1806,7 +1881,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-28T23:45:38.364Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:588",
@@ -1817,7 +1892,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-10-30T23:24:22.355Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:590",
@@ -1831,7 +1906,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-11-20T01:36:07.747Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "city-newsroom:592",
@@ -1842,7 +1917,7 @@
       "source": "city-newsroom",
       "publisher": "city-of-laredo",
       "firstSeen": "2026-11-21T01:00:28.597Z",
-      "lastSeenLive": "2026-12-06T20:00:41.194Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "laredo-utilities:https://laredoutilities.com/?p=2977",
@@ -1853,7 +1928,7 @@
       "source": "laredo-utilities",
       "publisher": "laredo-utilities",
       "firstSeen": "2026-09-16T06:20:44.546Z",
-      "lastSeenLive": "2026-12-07T01:40:09.487Z"
+      "lastSeenLive": "2026-12-08T01:30:37.662Z"
     },
     {
       "id": "legistar:stream:1331:agenda",
@@ -6220,47 +6295,35 @@
   "sources": {
     "city-bids": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-07T01:40:09.487Z",
-      "lastSuccess": "2026-12-06T20:00:41.194Z",
-      "lastError": {
-        "at": "2026-12-07T01:40:09.487Z",
-        "message": "HTTP 403 fetching https://www.cityoflaredo.com/services/bids-rfp-s"
-      }
+      "lastChecked": "2026-12-08T01:30:37.662Z",
+      "lastSuccess": "2026-12-08T01:30:37.662Z"
     },
     "city-calendar": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-07T01:40:09.487Z",
-      "lastNewItem": "2026-12-03T14:41:56.816Z",
-      "lastSuccess": "2026-12-06T20:00:41.194Z",
-      "lastError": {
-        "at": "2026-12-07T01:40:09.487Z",
-        "message": "HTTP 403 fetching https://www.cityoflaredo.com/government/city-calendar/-curm-12/-cury-2026"
-      }
+      "lastChecked": "2026-12-08T01:30:37.662Z",
+      "lastNewItem": "2026-12-08T01:30:37.662Z",
+      "lastSuccess": "2026-12-08T01:30:37.662Z"
     },
     "city-newsroom": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-07T01:40:09.487Z",
+      "lastChecked": "2026-12-08T01:30:37.662Z",
       "lastNewItem": "2026-11-21T01:00:28.597Z",
-      "lastSuccess": "2026-12-06T20:00:41.194Z",
-      "lastError": {
-        "at": "2026-12-07T01:40:09.487Z",
-        "message": "HTTP 403 fetching https://www.cityoflaredo.com/government/newsroom/-seldept-13-41"
-      }
+      "lastSuccess": "2026-12-08T01:30:37.662Z"
     },
     "laredo-utilities": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-07T01:40:09.487Z",
+      "lastChecked": "2026-12-08T01:30:37.662Z",
       "lastNewItem": "2026-09-16T06:20:44.546Z",
-      "lastSuccess": "2026-12-07T01:40:09.487Z"
+      "lastSuccess": "2026-12-08T01:30:37.662Z"
     },
     "legistar": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-07T01:40:09.487Z",
+      "lastChecked": "2026-12-08T01:30:37.662Z",
       "lastNewItem": "2026-12-05T02:10:47.234Z",
       "lastSuccess": "2026-12-06T01:23:17.711Z",
       "lastError": {
-        "at": "2026-12-07T01:40:09.487Z",
-        "message": "HTTP 500 fetching https://webapi.legistar.com/v1/cityoflaredo/bodies"
+        "at": "2026-12-08T01:30:37.662Z",
+        "message": "HTTP 403 fetching https://webapi.legistar.com/v1/cityoflaredo/bodies"
       }
     }
   }
