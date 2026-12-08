@@ -1928,7 +1928,7 @@
       "source": "laredo-utilities",
       "publisher": "laredo-utilities",
       "firstSeen": "2026-09-16T06:20:44.546Z",
-      "lastSeenLive": "2026-12-08T01:30:37.662Z"
+      "lastSeenLive": "2026-12-08T06:37:16.410Z"
     },
     {
       "id": "legistar:stream:1331:agenda",
@@ -6295,34 +6295,46 @@
   "sources": {
     "city-bids": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-08T01:30:37.662Z",
-      "lastSuccess": "2026-12-08T01:30:37.662Z"
+      "lastChecked": "2026-12-08T06:37:16.410Z",
+      "lastSuccess": "2026-12-08T01:30:37.662Z",
+      "lastError": {
+        "at": "2026-12-08T06:37:16.410Z",
+        "message": "HTTP 403 fetching https://www.cityoflaredo.com/services/bids-rfp-s"
+      }
     },
     "city-calendar": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-08T01:30:37.662Z",
+      "lastChecked": "2026-12-08T06:37:16.410Z",
       "lastNewItem": "2026-12-08T01:30:37.662Z",
-      "lastSuccess": "2026-12-08T01:30:37.662Z"
+      "lastSuccess": "2026-12-08T01:30:37.662Z",
+      "lastError": {
+        "at": "2026-12-08T06:37:16.410Z",
+        "message": "HTTP 403 fetching https://www.cityoflaredo.com/government/city-calendar/-curm-12/-cury-2026"
+      }
     },
     "city-newsroom": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-08T01:30:37.662Z",
+      "lastChecked": "2026-12-08T06:37:16.410Z",
       "lastNewItem": "2026-11-21T01:00:28.597Z",
-      "lastSuccess": "2026-12-08T01:30:37.662Z"
+      "lastSuccess": "2026-12-08T01:30:37.662Z",
+      "lastError": {
+        "at": "2026-12-08T06:37:16.410Z",
+        "message": "HTTP 403 fetching https://www.cityoflaredo.com/government/newsroom/-seldept-14-41"
+      }
     },
     "laredo-utilities": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-08T01:30:37.662Z",
+      "lastChecked": "2026-12-08T06:37:16.410Z",
       "lastNewItem": "2026-09-16T06:20:44.546Z",
-      "lastSuccess": "2026-12-08T01:30:37.662Z"
+      "lastSuccess": "2026-12-08T06:37:16.410Z"
     },
     "legistar": {
       "firstChecked": "2026-09-16T06:20:44.546Z",
-      "lastChecked": "2026-12-08T01:30:37.662Z",
+      "lastChecked": "2026-12-08T06:37:16.410Z",
       "lastNewItem": "2026-12-05T02:10:47.234Z",
       "lastSuccess": "2026-12-06T01:23:17.711Z",
       "lastError": {
-        "at": "2026-12-08T01:30:37.662Z",
+        "at": "2026-12-08T06:37:16.410Z",
         "message": "HTTP 403 fetching https://webapi.legistar.com/v1/cityoflaredo/bodies"
       }
     }
